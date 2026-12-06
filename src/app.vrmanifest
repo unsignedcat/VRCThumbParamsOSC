@@ -2,7 +2,7 @@
 	"source": "builtin",
 	"applications": [
 		{
-			"app_key": "i5ucc.thumbparamsosc",
+			"app_key": "unsignedcat.thumbparamsosc",
 			"launch_type": "binary",
 			"binary_path_windows": "./ThumbParamsOSC_NoConsole.exe",
 			"is_dashboard_overlay": true,

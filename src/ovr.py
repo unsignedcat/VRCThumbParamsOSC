@@ -26,7 +26,7 @@ class OVR:
         openvr.VRApplications().addApplicationManifest(manifest_path)
         logging.info("Application Manifest Added.")
         if os.path.isfile(first_launch_file):
-            openvr.VRApplications().setApplicationAutoLaunch("i5ucc.thumbparamsosc", True)
+            openvr.VRApplications().setApplicationAutoLaunch("unsignedcat.thumbparamsosc", True)
             logging.info("Application set to auto launch.")
             os.remove(first_launch_file)
         self.action_set_handle = openvr.VRInput().getActionSetHandle("/actions/thumbparams")

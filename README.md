@@ -1,7 +1,6 @@
-# <img src="https://github.com/I5UCC/VRCThumbParamsOSC/blob/468e25fb16f03daac756d693656c784094518efb/src/icon.ico" width="32" height="32"> ThumbParamsOSC
-[![Github All Releases](https://img.shields.io/github/downloads/i5ucc/VRCThumbParamsOSC/total.svg)](https://github.com/I5UCC/VRCThumbParamsOSC/releases/latest) 
-[![GitHub release (latest by date)](https://img.shields.io/github/downloads/i5ucc/VRCThumbParamsOSC/latest/total?label=Latest%20version%20downloads)](https://github.com/I5UCC/VRCThumbParamsOSC/releases/latest)
-<a href='https://ko-fi.com/i5ucc' target='_blank'><img height='35' style='border:0px;height:25px;' src='https://github.com/user-attachments/assets/8e34a7ee-641a-4bce-ab72-b6b647eb892d' border='0' alt='Buy Me a Coffee at ko-fi.com' />
+# <img src="https://github.com/unsignedcat/VRCThumbParamsOSC/blob/468e25fb16f03daac756d693656c784094518efb/src/icon.ico" width="32" height="32"> ThumbParamsOSC
+[![Github All Releases](https://img.shields.io/github/downloads/unsignedcat/VRCThumbParamsOSC/total.svg)](https://github.com/unsignedcat/VRCThumbParamsOSC/releases/latest) 
+[![GitHub release (latest by date)](https://img.shields.io/github/downloads/unsignedcat/VRCThumbParamsOSC/latest/total?label=Latest%20version%20downloads)](https://github.com/unsignedcat/VRCThumbParamsOSC/releases/latest)
 
 OSC program that makes SteamVR controller actions, Tracker button actions and XInput actions accessible as Avatar Parameters.
 
@@ -9,7 +8,7 @@ Currently supports ***Valve-Index***, ***Oculus(Meta)-Touch***, SteamVR Trackers
 
 ### [<img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6ca814282eca7172c6_icon_clyde_white_RGB.svg"  width="20" height="20"> Discord Support Server](https://discord.gg/rqcWHje3hn)
 
-### [🢃 Download Latest release](https://github.com/I5UCC/VRCThumbParamsOSC/releases/latest)
+### [🢃 Download Latest release](https://github.com/unsignedcat/VRCThumbParamsOSC/releases/latest)
 
 # Available Parameters
 
@@ -118,7 +117,7 @@ The int ***ControllerType*** gives what controller is currently being used:
 
 Tracker Power button parameters require Tracker roles to be set up in SteamVR: <br>
 Go to `SteamVR-Settings > Manage Trackers` and set up tracking roles for each tracker respectively:
-![268513445-16f47092-6f8b-4de6-9d5d-118fc9135c29](https://github.com/I5UCC/VRCThumbParamsOSC/assets/43730681/d2f771d8-dec4-46a0-9a55-6f02ce449eb1)
+![268513445-16f47092-6f8b-4de6-9d5d-118fc9135c29](https://github.com/unsignedcat/VRCThumbParamsOSC/assets/43730681/d2f771d8-dec4-46a0-9a55-6f02ce449eb1)
 
 # How to use
 
@@ -151,13 +150,13 @@ To mitigate this there are a three things you can do:
 - Disable all parameters that you do not need.
 - Switch to a different mode then "Always Send"
 - Lower the Polling Rate
-You can read on how to do that in [#Configuration](https://github.com/I5UCC/VRCThumbParamsOSC?tab=readme-ov-file#configuration)
+You can read on how to do that in [#Configuration](https://github.com/unsignedcat/VRCThumbParamsOSC?tab=readme-ov-file#configuration)
 
 # Configuration
 
 Running `Configurator.exe` lets you customize the Parameters that you want to have sent to VRChat, and some more things:
 
-![grafik](https://github.com/I5UCC/VRCThumbParamsOSC/assets/43730681/bcac43cf-539f-4a50-b2a7-03ee62a83892)
+![grafik](https://github.com/unsignedcat/VRCThumbParamsOSC/assets/43730681/bcac43cf-539f-4a50-b2a7-03ee62a83892)
 
 Unchecking or checking any of the parameters and the hitting `save` will save the current settings. <br>
 You can use the buttons below to do quick unticking or ticking of groups of parameters <br>
@@ -191,7 +190,7 @@ You can run this by using ```ThumbParamsOSC.exe {Arguments}``` in command line.
 - [benaclejames](https://github.com/benaclejames) and [Greendayle](https://github.com/Greendayle) for the inspiration!
 
 # Great Projects making use of ThumbparamsOSC:
-- [VRC-ASL_Gestures](https://github.com/I5UCC/VRC-ASL_Gestures) by me :)
-- [VRCImmersiveImmobilize](https://github.com/I5UCC/VRCImmersiveImmobilize) by me :)
+- [VRC-ASL_Gestures](https://github.com/unsignedcat/VRC-ASL_Gestures) by me :)
+- [VRCImmersiveImmobilize](https://github.com/unsignedcat/VRCImmersiveImmobilize) by me :)
 - [AutoImmobilizeOSC](https://github.com/SouljaVR/AutoImmobilizeOSC) by [SouljaVR](https://github.com/SouljaVR)
 - [Drone-OSC-Controller](https://github.com/qbitzvr/Drone-OSC-Controller) by [Qbitz](https://github.com/qbitzvr)
